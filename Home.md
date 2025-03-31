@@ -17,7 +17,7 @@ To start using PhysiXSharp, follow these steps:
 
 1. **Install the Library**
 
-Download the PhysiXSharp.Core dll and place it anywhere within your project. Make sure to reference it in your IDE of choice.
+   Download the PhysiXSharp.Core dll and place it anywhere within your project. Make sure to reference it in your IDE of choice.
 
 2. **Initialize the Physics System**
    ```csharp
