@@ -29,7 +29,7 @@ Download the PhysiXSharp.Core dll and place it anywhere within your project. Mak
    Rigidbody bodyA = Rigidbody.CreateRigidbody(Collider.CreateCircleCollider(1d), position: new Vector(5, 5), initialVelocity: new Vector(1, 0));
    Rigidbody bodyN = Rigidbody.CreateRigidbody(Collider.CreateRectangleCollider(new Vector(1.5, 1)), position: new Vector(10, 5), initialVelocity: new Vector(-1, 0));
    ```
-4. **Subscribe to the Collision Event**
+4. **Subscribe to a Collision Event**
    ```
    bodyA.OnCollisionEnterSubscribe(manifold => {Console.WriteLine($"Collision between {manifold.RigidbodyA.Id} and {manifold.RigidbodyB.Id});});
    ```
