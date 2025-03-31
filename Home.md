@@ -41,7 +41,6 @@ To start using PhysiXSharp, follow these steps:
 - [Documentation](./Documentation)
 - [Examples & Tutorials](./Examples)
 
-<!-- 
 ## License
 
-PhysiXSharp is licensed under the [MIT License](./LICENSE). -->
+PhysiXSharp is licensed under the [MIT License](./LICENSE).
