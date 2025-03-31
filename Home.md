@@ -1,6 +1,6 @@
-# PhysiXSharp Wiki
+# Motus Wiki
 
-Welcome to the **PhysiXSharp** Wiki! This library is a **modular 2D physics system** built with **Separating Axis Theorem (SAT) collision detection** and **impulse-based physics solving**.
+Welcome to the **Motus** Wiki! This library is a **modular 2D physics system** built with **Separating Axis Theorem (SAT) collision detection** and **impulse-based physics solving**.
 
 ## Features
 
@@ -13,15 +13,15 @@ Welcome to the **PhysiXSharp** Wiki! This library is a **modular 2D physics syst
 
 ## Quick Start
 
-To start using PhysiXSharp, follow these steps:
+To start using Motus, follow these steps:
 
 1. **Install the Library**
 
-   Download the PhysiXSharp.Core dll and place it anywhere within your project. Make sure to reference it in your IDE of choice.
+   Download the MotusPhysics.Core dll and place it anywhere within your project. Make sure to reference it in your IDE of choice.
 
 2. **Initialize the Physics System**
    ```csharp
-   PhysiX.Initialize();
+   Motus.Initialize();
    ```
 3. **Create and Add Bodies**
    ```csharp
@@ -43,4 +43,4 @@ To start using PhysiXSharp, follow these steps:
 
 ## License
 
-PhysiXSharp is licensed under the [MIT License](./LICENSE).
+MotusPhysics is licensed under the [MIT License](./LICENSE).
