@@ -1,3 +1,4 @@
+# Installation Guide
 To start using Motus, follow these steps:
 
 1. **Download**
