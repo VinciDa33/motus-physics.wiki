@@ -2,7 +2,7 @@
 
 ## Modules
 
-* [Motus Core](./Documentation: Motus)
+* [Motus Core](./Motus)
 * [Motus Ray Casting]()
 * [Motus Visualizer]()
 
