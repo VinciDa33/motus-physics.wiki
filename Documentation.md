@@ -2,11 +2,11 @@
 
 ## Modules
 
-* [Motus Core](./Motus)
+* [Motus Core]()
 * [Motus Ray Casting]()
 * [Motus Visualizer]()
 
 ## Classes
 
-* [Motus]()
+* [Motus](./Motus)
 * [Logger]()
