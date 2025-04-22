@@ -29,4 +29,8 @@ To start using Motus, follow these steps:
    Motus.Initialize();
    ```
 
+***
+
 That is it. You should be seeing a message in your console saying "Motus is initialized".
+
+To familiarize yourself with how to utilize Motus, see the [documentation](./Documentation) or have a look at some [examples & tutorials](./Examples)
