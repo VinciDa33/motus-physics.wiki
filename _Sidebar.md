@@ -4,11 +4,11 @@
 <details> 
 <summary>Modules</summary>
 
-## Motus Core
+### Motus Core
 
-## Motus Ray Casting
+### Motus Ray Casting
 
-## Motus Visualizer
+### Motus Visualizer
 </details>
 
 # [Examples](./Examples)
