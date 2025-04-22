@@ -1,8 +1,9 @@
 # [Home](./Home)
 # [Installation](./Installation)
-# [Documentation](./Documentation)
+<details> <summary>Documentation</summary>
 ## Motus Core
 ## Motus Ray Casting
 ## Motus Visualizer
+</details>
 # [Examples](./Examples)
 # [License](./LICENSE)
