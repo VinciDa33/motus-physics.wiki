@@ -14,6 +14,7 @@ To start using Motus, follow these steps:
 3. **Extension Modules**
 
    _This step is only relevant, if you chose to download any extension modules (dll files other than Core)._
+   
    If the Core module is located in the same directory as the extensions, you should not need to do anything.
    However if they are placed somewhere else, use the following line of code, to tell the Core dll where to find them.
 
