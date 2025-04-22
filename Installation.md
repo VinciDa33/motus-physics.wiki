@@ -2,7 +2,7 @@ To start using Motus, follow these steps:
 
 1. **Download**
 
-   Go to the releases page of this repository. Find the newest release and download the MotusPhysics.Core.dll file.
+   Go to the [releases page](https://github.com/VinciDa33/motus-physics/releases) of this repository. Find the newest release and download the MotusPhysics.Core.dll file.
    This is the only file that is strictly necessary. If you want some of the functionalities of the other modules, download those files too.
 
 2. **Setup**
