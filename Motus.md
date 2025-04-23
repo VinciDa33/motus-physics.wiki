@@ -36,3 +36,37 @@ This will also find and initialize all extensions, unless module loading has bee
 public static void Initialize()
 ```
 ***
+
+**SetModulePath**
+
+Used to set the path to the directory containing all extension modules.
+```csharp
+public static void SetModulePath(string path)
+```
+***
+
+**SetPhysicsUpdateRate**
+
+Sets the amount of physics updates per second.
+Default is 40.
+```csharp
+public static void SetPhysicsUpdateRate(int stepsPerSecond)
+```
+***
+
+**DisableModuleLoading**
+
+Must be called before initialization.
+Disables the loading and initialization of extension modules.
+```csharp
+public static void DisableModuleLoading()
+```
+***
+
+**Shutdown**
+
+Shuts down the physics thread and all extension modules.
+```csharp
+public static void Shutdown()
+```
+***
