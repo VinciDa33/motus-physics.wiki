@@ -8,7 +8,7 @@ The core package of Motus. Here you will find all the core functionality of the 
 * **[Logger](./Logger)** | _class_
 * **[Time](./Time)** | _class_
 
-### Modules
+### Module Handling
 * **[ModuleManager](./ModuleManager)** | _singleton class_
 * **[IMotusModule](./IMotusModule)** | _interface_
 
