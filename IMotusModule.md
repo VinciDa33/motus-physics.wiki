@@ -7,22 +7,23 @@
 
 ## Methods
 
-**Initialize**  
+### Initialize  
 Called once to initialize the module.  
 ```csharp
 public void Initialize()
 ```
 ***
 
-**Update**  
+### Update
 Called every simulation step to update the module.  
 ```csharp
 public void Update()
 ```
 ***
 
-**Shutdown**  
-Called when the system is shutting down. Used for cleanup or finalization.  
+### Shutdown  
+Called when the system is shutting down. Used for cleanup or finalization.
+Can be manually called to shutdown a single module.
 ```csharp
 public void Shutdown()
 ```
