@@ -2,9 +2,9 @@
 
 ## Modules
 
-* [Motus Core]()
-* [Motus Ray Casting]()
-* [Motus Visualizer]()
+* [Motus Core](./Motus Core)
+* [Motus Ray Casting](./Motus Ray Casting)
+* [Motus Visualizer](./Motus Visualizer)
 
 ## Classes
 
