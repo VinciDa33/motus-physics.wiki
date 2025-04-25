@@ -9,6 +9,7 @@
 * **[Factory Methods](#Factory-Methods)**
 
 ***
+<br/>
 
 ## Relations
 
@@ -19,12 +20,14 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
 Representation of a physical object. Contains all the physical information of an object.
 
 ***
+<br/>
 
 ## Attributes
 
@@ -189,7 +192,7 @@ Delegate for handling collision callback events
 public delegate void CollisionDelegate(CollisionManifold manifold);
 ```
 ***
-
+<br/>
 
 ## Methods
 
@@ -283,6 +286,7 @@ Set the gravity vector for this body.
 public void SetGravity(Vector gravity)
 ```
 ***
+<br/>
 
 ## Event Subscription Methods
 
@@ -341,7 +345,7 @@ Unsubscribe a method from being called when this body stops colliding with anoth
 public void OnCollisionExitUnsubscribe(CollisionDelegate handler)
 ```
 ***
-
+<br/>
 
 ## Factory Methods
 
