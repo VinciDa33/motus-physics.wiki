@@ -9,5 +9,5 @@
 ## Classes
 
 * [Motus](./Motus)
-* [Logger]()
+* [Logger](./Logger)
 * [RigidBody](./RigidBody)
