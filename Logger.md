@@ -8,6 +8,7 @@
 * **[Methods](#Methods)**  
 
 ***
+<br/>
 
 ## Relations
 
@@ -18,12 +19,14 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
 Logger object for printing messages, warnings and errors to the console.
 
 ***
+<br/>
 
 ## Constructor
 
@@ -33,6 +36,7 @@ Creates a new logger object with a named source.
 public Logger(string logSource)
 ```
 ***
+<br/>
 
 ## Attributes
 
@@ -56,6 +60,7 @@ The color used when writing error messages to the console.
 public ConsoleColor ErrorLogColor
 ```
 ***
+<br/>
 
 ## Methods
 
