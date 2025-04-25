@@ -7,6 +7,7 @@
 * **[Attributes](#Attributes)**  
 
 ***
+<br/>
 
 ## Relations
 
@@ -17,6 +18,7 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
@@ -32,6 +34,7 @@ Creates a new Axis-Aligned Bounding Box (AABB) with a minimum and maximum point.
 public AABB(Vector min, Vector max)
 ```
 ***
+<br/>
 
 ## Attributes
 
