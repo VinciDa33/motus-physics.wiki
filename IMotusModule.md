@@ -1,7 +1,26 @@
 # IMotusModule | _Interface_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Methods](#Methods)**
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Module interface used for dynamically loading extension modules.
+Implementing this interface allows the Motus Core module loader to find and initialize the implementing class.
 
 ***
 
