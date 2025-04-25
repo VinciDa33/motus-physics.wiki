@@ -10,10 +10,10 @@
 ## Relations
 
 ### Extends:
-**[Collider](./Collider)**
+[Collider](./Collider)
 
 ### Implements:
-**None**
+None
 
 ***
 
