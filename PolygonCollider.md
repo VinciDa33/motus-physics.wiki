@@ -1,7 +1,25 @@
 # PolygonCollider | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**
+
+***
+
+## Relations
+
+### Extends:
+[Collider](./Collider)
+
+### Implements:
+None
+
+***
+
+## Description
+
+Polygon implementation of the collider class.
 
 ***
 
