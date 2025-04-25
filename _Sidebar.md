@@ -4,9 +4,9 @@
 <details> 
 <summary>Modules</summary>
 
-[Motus Core](./Motus-Core)
-[Motus Ray Casting](./Motus-Ray-Casting)
-[Motus Visualizer](./Motus-Visualizer)
+[Motus Core](./Motus-Core)<br/>
+[Motus Ray Casting](./Motus-Ray-Casting)<br/>
+[Motus Visualizer](./Motus-Visualizer)<br/>
 
 </details>
 
