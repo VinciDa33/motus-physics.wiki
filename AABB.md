@@ -1,8 +1,26 @@
 # AABB | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Constructor](#Constructor)**  
 * **[Attributes](#Attributes)**  
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Simple class for representing an axis aligned box
 
 ***
 
