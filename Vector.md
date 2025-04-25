@@ -1,11 +1,33 @@
 # Vector | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Constructor](#Constructor)**  
-* **[Attributes](#Attributes)**  
+* **[Attributes](#Attributes)**
+* **[Operators](#Operators)**  
 * **[Methods](#Methods)**  
 
 ***
+<br/>
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+<br/>
+
+## Description
+
+Mathematical vector class used throughout Motus.
+
+***
+<br/>
 
 ## Constructor
 
@@ -15,6 +37,7 @@ Creates a new Vector with the specified x and y values.
 public Vector(double x, double y)
 ```
 ***
+<br/>
 
 ## Attributes
 
@@ -38,6 +61,53 @@ A static property representing a Vector (0, 0).
 public static Vector Zero => new Vector(0d, 0d)
 ```
 ***
+<br/>
+
+## Operators
+
+### Positive Prefix
+Returns the vector
+```csharp
+public static Vector operator +(Vector v) => v;
+```
+***
+
+### Negative Prefix
+Returns the negative of the vector. 
+```csharp
+public static Vector operator -(Vector v) => new Vector(-v.x, -v.y);
+```
+***
+
+### Addition
+Adds two vectors 
+```csharp
+public static Vector operator +(Vector v1, Vector v2) => new Vector(v1.x + v2.x, v1.y + v2.y)
+```
+***
+
+### Subtraction
+Subtracts one vector from another.
+```csharp
+public static Vector operator -(Vector v1, Vector v2) => new Vector(v1.x - v2.x, v1.y - v2.y)
+```
+***
+
+### Multiplication
+Multiplies two vectors 
+```csharp
+public static Vector operator *(Vector v1, double d) => new Vector(v1.x * d, v1.y * d)
+public static Vector operator *(double d, Vector v1) => new Vector(v1.x * d, v1.y * d)
+```
+***
+
+### Division
+Divides a vector by a scalar
+```csharp
+public static Vector operator /(Vector v1, double d) => new Vector(v1.x / d, v1.y / d)
+```
+***
+<br/>
 
 ## Methods
 
