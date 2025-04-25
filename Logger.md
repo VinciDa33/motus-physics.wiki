@@ -1,28 +1,38 @@
 # Logger | _Class_
 
 ## Contents
+* **[Constructor](#Constructor)**  
 * **[Attributes](#Attributes)**  
 * **[Methods](#Methods)**  
 
 ***
 
+## Constructor
+
+### Logger 
+Creates a new logger object with a named source.
+```csharp
+public Logger(string logSource)
+```
+***
+
 ## Attributes
 
-**MessageLogColor**  
+### MessageLogColor
 The color used when writing standard log messages to the console.  
 ```csharp
 public ConsoleColor MessageLogColor
 ```
 ***
 
-**WarningLogColor**  
+### WarningLogColor 
 The color used when writing warning messages to the console.  
 ```csharp
 public ConsoleColor WarningLogColor
 ```
 ***
 
-**ErrorLogColor**  
+### ErrorLogColor
 The color used when writing error messages to the console.  
 ```csharp
 public ConsoleColor ErrorLogColor
@@ -31,14 +41,14 @@ public ConsoleColor ErrorLogColor
 
 ## Methods
 
-**EnableLogging**  
+### EnableLogging  
 Enables logging of all messages. Enabled by default.  
 ```csharp
 public void EnableLogging()
 ```
 ***
 
-**DisableLogging**  
+### DisableLogging
 Disables all logging, including warnings and errors.  
 ```csharp
 public void DisableLogging()
@@ -52,42 +62,42 @@ public void EnableWarnings()
 ```
 ***
 
-**DisableWarnings**  
+### DisableWarnings
 Disables logging of warning messages.  
 ```csharp
 public void DisableWarnings()
 ```
 ***
 
-**EnableErrors**  
+### EnableErrors
 Enables logging of error messages. Enabled by default.  
 ```csharp
 public void EnableErrors()
 ```
 ***
 
-**DisableErrors**  
+### DisableErrors
 Disables logging of error messages.  
 ```csharp
 public void DisableErrors()
 ```
 ***
 
-**Log**  
+### Log
 Writes a standard message to the console using this logger’s source identifier.  
 ```csharp
 public void Log(string message)
 ```
 ***
 
-**LogWarning**  
+### LogWarning
 Writes a warning message to the console using this logger’s source identifier.  
 ```csharp
 public void LogWarning(string warningMessage)
 ```
 ***
 
-**LogError**  
+### LogError
 Writes an error message to the console using this logger’s source identifier.  
 ```csharp
 public void LogError(string errorMessage)
