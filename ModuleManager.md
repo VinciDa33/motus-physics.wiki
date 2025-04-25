@@ -8,7 +8,7 @@
 
 ## Attributes
 
-**Instance**  
+### Instance
 Singleton instance of the `ModuleManager`.  
 ```csharp
 internal static ModuleManager Instance { get; }
@@ -17,7 +17,7 @@ internal static ModuleManager Instance { get; }
 
 ## Methods
 
-**GetListOfLoadedModules**  
+### GetListOfLoadedModules 
 Returns a list of the fully qualified names of all loaded modules.  
 ```csharp
 public String[] GetListOfLoadedModules()
