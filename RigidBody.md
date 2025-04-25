@@ -1,13 +1,28 @@
 # RigidBody | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**
-
 * **[Methods](#Methods)**
-
 * **[Event Subscription Methods](#Event-Subscription-Methods)**
-
 * **[Factory Methods](#Factory-Methods)**
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Representation of a physical object. Contains all the physical information of an object.
 
 ***
 
