@@ -6,12 +6,14 @@
 * **[Methods](#Methods)**
 
 ***
+<br/>
 
 ## Description
 
 The main class used to interface with Motus Physics.
 
 ***
+<br/>
 
 ## Attributes
 
@@ -38,6 +40,7 @@ The time object used by the Motus system, and all extensions.
 public static Time Time { get; }
 ```
 ***
+<br/>
 
 ## Methods
 
