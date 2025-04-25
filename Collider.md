@@ -1,9 +1,27 @@
 # Collider | _Abstract Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**
 * **[Methods](#Methods)**
 * **[Factory Methods](#Factory-Methods)**
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Base class for all colliders. Contains factories for common colliders.
 
 ***
 
