@@ -6,6 +6,7 @@
 * **[Attributes](#Attributes)**
 
 ***
+<br/>
 
 ## Relations
 
@@ -16,12 +17,14 @@
 None
 
 ***
+<br/>
 
 ## Description
 
 Circle implementation of the collider class.
 
 ***
+<br/>
 
 ## Attributes
 
