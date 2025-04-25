@@ -1,7 +1,25 @@
 # CircleCollider | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**
+
+***
+
+## Relations
+
+### Extends:
+**[Collider](./Collider)**
+
+### Implements:
+**None**
+
+***
+
+## Description
+
+Circle implementation of the collider class.
 
 ***
 
