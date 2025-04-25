@@ -12,9 +12,13 @@ If you are working with a specific Motus extension, or just the core system, pic
 
 * [Motus](./Motus) | _static class_ 
 * [Logger](./Logger) | _class_
-* [PhysicsManager](./PhysicsManager) | _singleton class_
 * [RigidBody](./RigidBody) | _class_
 * [Axis Aligned Bounding Box](./AABB) | _class_
+
+## Singleton Classes
+* [PhysicsManager](./PhysicsManager) | _singleton class_
+
+## Abstract Classes
 
 ## Interfaces
 
