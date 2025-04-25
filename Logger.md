@@ -1,9 +1,27 @@
 # Logger | _Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Constructor](#Constructor)**  
 * **[Attributes](#Attributes)**  
 * **[Methods](#Methods)**  
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Logger object for printing messages, warnings and errors to the console.
 
 ***
 
