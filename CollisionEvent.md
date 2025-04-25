@@ -2,6 +2,7 @@
 
 ## Contents
 * **[Relations](#Relations)**
+* **[Constructor](#Constructor)**
 * **[Description](#Description)**
 * **[Attributes](#Attributes)**
 
@@ -23,6 +24,16 @@ None
 
 Represents a collision event between two rigid bodies. It contains information about the two bodies involved, the normal of the collision, and the penetration depth at the point of contact.
 
+***
+<br/>
+
+## Constructor
+
+### CollisionEvent
+Creates a new Collision Event. 
+```csharp
+public CollisionEvent(RigidBody rigidBodyA, RigidBody rigidBodyB, Vector collisionNormal, double penetrationDepth)
+```
 ***
 <br/>
 
