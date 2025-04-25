@@ -1,8 +1,26 @@
 # ModuleManager | _Singleton Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**  
 * **[Methods](#Methods)**  
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Responsible for loading and handling extension modules.
 
 ***
 
