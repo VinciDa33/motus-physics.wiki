@@ -8,6 +8,7 @@
 * **[Factory Methods](#Factory-Methods)**
 
 ***
+<br/>
 
 ## Relations
 
@@ -18,12 +19,14 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
 Base class for all colliders. Contains factories for common colliders.
 
 ***
+<br/>
 
 ## Attributes
 
@@ -75,6 +78,7 @@ The normals of the collider.
 public Vector[] Normals { get; protected set; } = [];
 ```
 ***
+<br/>
 
 ## Methods
 
@@ -112,6 +116,7 @@ Checks if the axis-aligned bounding boxes of two colliders are overlapping.
 public static bool OverlapAABB(Collider colliderA, Collider colliderB)
 ```
 ***
+<br/>
 
 ## Factory Methods
 
