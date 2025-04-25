@@ -1,8 +1,26 @@
 # PhysicsManager | _Singleton Class_
 
 ## Contents
+* **[Relations](#Relations)**
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**  
 * **[Methods](#Methods)**  
+
+***
+
+## Relations
+
+### Extends:
+None
+
+### Implements:
+None
+
+***
+
+## Description
+
+Manages all rigid bodies and runs the collision checks and resolutions.
 
 ***
 
