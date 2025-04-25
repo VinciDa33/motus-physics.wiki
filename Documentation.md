@@ -4,16 +4,17 @@
 
 If you are working with a specific Motus extension, or just the core system, pick a module documentation page and see only classes from that module.
 
-* [Motus Core](./Motus-Core)
-* [Motus Ray Casting](./Motus-Ray-Casting)
-* [Motus Visualizer](./Motus-Visualizer)
+* [Motus Core](./Motus-Core) | _module_
+* [Motus Ray Casting](./Motus-Ray-Casting) | _module_
+* [Motus Visualizer](./Motus-Visualizer) | _module_
 
 ## Classes
 
-* [Motus](./Motus)
-* [Logger](./Logger)
-* [PhysicsManager](./PhysicsManager)
-* [RigidBody](./RigidBody)
+* [Motus](./Motus) | _static class_ 
+* [Logger](./Logger) | _class_
+* [PhysicsManager](./PhysicsManager) | _singleton class_
+* [RigidBody](./RigidBody) | _class_
+* [Axis Aligned Bounding Box](./AABB) | _class_
 
 ## Interfaces
 
