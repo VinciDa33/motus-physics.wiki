@@ -7,6 +7,7 @@
 * **[Methods](#Methods)**  
 
 ***
+<br/>
 
 ## Relations
 
@@ -17,12 +18,14 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
 Responsible for loading and handling extension modules.
 
 ***
+<br/>
 
 ## Attributes
 
