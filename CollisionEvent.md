@@ -2,8 +2,8 @@
 
 ## Contents
 * **[Relations](#Relations)**
-* **[Constructor](#Constructor)**
 * **[Description](#Description)**
+* **[Constructor](#Constructor)**
 * **[Attributes](#Attributes)**
 
 ***
