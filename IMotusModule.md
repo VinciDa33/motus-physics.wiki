@@ -6,6 +6,7 @@
 * **[Methods](#Methods)**
 
 ***
+<br/>
 
 ## Relations
 
@@ -16,6 +17,7 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
@@ -23,6 +25,7 @@ Module interface used for dynamically loading extension modules.
 Implementing this interface allows the Motus Core module loader to find and initialize the implementing class.
 
 ***
+<br/>
 
 ## Methods
 
