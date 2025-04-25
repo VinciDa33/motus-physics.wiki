@@ -3,5 +3,7 @@ The core package of Motus. Here you will find all the core functionality of the 
 
 ## Classes
 
-* **[Motus](./Motus)**
-* **[RigidBody](./RigidBody)**
+* **[Motus](./Motus)** | _static class_
+* **[Logger](./Logger)** | _class_
+* **[PhyiscsManager](./PhyiscsManager)** | _singleton class_
+* **[RigidBody](./RigidBody)** _class_
