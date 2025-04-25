@@ -1,12 +1,17 @@
 # Motus | _Static Class_
 
 ## Contents
+* **[Description](#Description)**
 * **[Attributes](#Attributes)**
-
 * **[Methods](#Methods)**
 
 ***
 
+## Description
+
+The main class used to interface with Motus Physics.
+
+***
 
 ## Attributes
 
