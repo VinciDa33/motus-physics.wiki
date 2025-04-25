@@ -7,6 +7,7 @@
 * **[Methods](#Methods)**  
 
 ***
+<br/>
 
 ## Relations
 
@@ -17,12 +18,14 @@ None
 None
 
 ***
+<br/>
 
 ## Description
 
 Manages all rigid bodies and runs the collision checks and resolutions.
 
 ***
+<br/>
 
 ## Attributes
 
@@ -39,6 +42,7 @@ List of all current collision manifolds calculated during the last physics updat
 public List<CollisionManifold> Manifolds { get; private set; }
 ```
 ***
+<br/>
 
 ## Methods
 
