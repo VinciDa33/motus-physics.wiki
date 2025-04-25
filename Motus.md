@@ -1,5 +1,13 @@
 # Motus | _Static Class_
 
+## Contents
+* **[Attributes](#Attributes)**
+
+* **[Methods](#Methods)**
+
+***
+
+
 ## Attributes
 
 **IsInitialized**
