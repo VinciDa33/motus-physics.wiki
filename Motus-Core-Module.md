@@ -17,7 +17,7 @@ The core package of Motus. Here you will find all the core functionality of the 
 * **[RigidBody](./RigidBody)** | _class_
 
 ### Colliders
-* **[Axis Aligned Bounding Box](./AABB)** | _class_
+* **[AABB (Axis Aligned Bounding Box)](./AABB)** | _class_
 * **[Collider](./Collider)** | _abstract class_
 * **[CircleCollider](./CircleCollider)** | _class_
 * **[PolygonCollider](./PolygonCollider)** | _class_
