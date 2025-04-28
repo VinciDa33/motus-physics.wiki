@@ -135,7 +135,10 @@ public static PolygonCollider CreateRectangleCollider(Vector size)
 ***
 
 #### CreatePolygonCollider  
-Creates a polygon collider with the specified points (must have at least 3 points).  
+Creates a polygon collider with the specified points (must have at least 3 points).
+> [!WARNING]
+> The points used for the constructor must be in a clockwise order, otherwise the polygons normals will be incorrect!
+
 ```csharp
 public static PolygonCollider CreatePolygonCollider(params Vector[] points)
 ```
