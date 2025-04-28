@@ -5,15 +5,12 @@
 <summary>Modules</summary>
 
 **[Motus Core](./Motus-Core)**
-
 <br/>
 
 **[Motus Ray Casting](./Motus-Ray-Casting)**
-
 <br/>
 
 **[Motus Visualizer](./Motus-Visualizer)**
-
 <br/>
 
 </details>
