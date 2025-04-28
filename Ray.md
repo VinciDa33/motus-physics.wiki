@@ -5,7 +5,6 @@
 * **[Description](#Description)**
 * **[Constructors](#Constructors)**
 * **[Attributes](#Attributes)**
-* **[Methods](#Methods)**
 
 ***
 <br/>
