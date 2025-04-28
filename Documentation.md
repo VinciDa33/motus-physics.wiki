@@ -4,7 +4,7 @@
 
 If you are working with a specific Motus extension, or just the core system, pick a module documentation page and see only classes from that module.
 
-* **[Motus Core](./Motus-Core Module)** | _module_
+* **[Motus Core](./Motus-Core-Module)** | _module_
 * **[Motus Ray Casting](./Motus-Ray-Casting)** | _module_
 * **[Motus Visualizer](./Motus-Visualizer)** | _module_
 
