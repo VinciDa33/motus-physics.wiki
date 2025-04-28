@@ -22,6 +22,9 @@ If you are working with a specific Motus extension, or just the core system, pic
 * **[CollisionManifold](./CollisionManifold)** | _class_
 * **[CollisionResolution](./CollisionResolution)** | _class_
 * **[Vector](./Vector)** |  _class_
+* **[MotusRaycast](./MotusRaycast)** | _static class_
+* **[Ray](./Ray)** | _class_
+* **[RayCastHit](./RayCastHit)** | _class_
 
 ## Singleton Classes
 * **[ModuleManager](./ModuleManager)** | _singleton class_
