@@ -25,6 +25,7 @@ If you are working with a specific Motus extension, or just the core system, pic
 * **[MotusRaycast](./MotusRaycast)** | _static class_
 * **[Ray](./Ray)** | _class_
 * **[RayCastHit](./RayCastHit)** | _class_
+* **[MotusVisualizer](./MotusVisualizer)** | _static class_
 
 ## Singleton Classes
 * **[ModuleManager](./ModuleManager)** | _singleton class_
