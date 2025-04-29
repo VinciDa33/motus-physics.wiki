@@ -20,6 +20,9 @@
 <details> 
 <summary>Examples</summary>
 
+**[Utilizing the Visualizer](./Utilizing-the-Visualizer)**
+<br/>
+
 </details>
 
 # [License](./LICENSE)
