@@ -70,6 +70,7 @@ public Vector Position { get; private set; }
 ### Velocity
 
 The current velocity vector of this rigid body.
+The value is in meters per second.
 ```csharp
 public Vector Velocity { get; private set; }
 ```
@@ -141,6 +142,7 @@ public double InverseInertia { get; private set; }
 
 The gravity vector of this rigid body.
 Describes the direction and amount of gravity applied to this body.
+The magnitude of the vector is the amount of gravity in meters per second per second.
 ```csharp
 public Vector Gravity { get; private set; }
 ```
