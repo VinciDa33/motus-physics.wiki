@@ -1,6 +1,6 @@
 # Examples
 
-## SomeExample1
+## [Utilizing the Visualizer](./Utilizing-the-Visualizer)
 
 ## SomeExample2
 
